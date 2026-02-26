@@ -1,1 +1,2 @@
 * text=auto eol=lf
+*.Bfloat filter=lfs diff=lfs merge=lfs -text
